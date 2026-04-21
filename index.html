@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agente Autos — Consultoria automotiva que cuida do seu sonho</title>
+<meta name="description" content="Assessoria completa na compra, venda, avaliação e manutenção de veículos. Encontramos, negociamos e cuidamos de tudo para você. Sua consultoria automotiva de confiança.">
+<meta name="theme-color" content="#001331">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<!-- ========= TOPBAR ========= -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <div class="topbar-offer">
+      <strong>Avaliação gratuita</strong> do seu veículo — resposta em até 24h
+    </div>
+    <div class="topbar-contact">
+      <a href="tel:+5511916368972" aria-label="Telefone">📞 (11) 91636-8972</a>
+      <a href="mailto:contato@agente.autos" aria-label="E-mail">✉ contato@agente.autos</a>
+    </div>
+  </div>
+</div>
+
+<!-- ========= HEADER ========= -->
+<header class="header">
+  <div class="container">
+    <nav class="nav">
+      <a href="#" class="nav-logo" aria-label="Agente Autos">
+        <span class="nav-logo-mark">A</span>
+        <span class="nav-logo-text">
+          Agente Autos
+          <small>Consultoria automotiva</small>
+        </span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#por-que">Por que nós</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#estoque">Estoque</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="https://wa.me/5511916368972?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20consultoria." class="btn btn-whatsapp btn-sm" target="_blank" rel="noopener">WhatsApp</a>
+        <button class="nav-toggle" aria-label="Abrir menu"><span></span></button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ========= HERO EDITORIAL ========= -->
+<section class="hero-editorial" aria-label="Consultoria automotiva premium">
+  <div class="hero-editorial-bg" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=1920&auto=format&fit=crop&q=85" alt="" loading="eager">
+    <div class="hero-editorial-overlay"></div>
+  </div>
+
+  <div class="container">
+    <div class="hero-editorial-grid">
+      <div class="hero-editorial-content">
+        <span class="hero-editorial-eyebrow">Consultoria automotiva premium · São Paulo</span>
+        <h1 class="hero-editorial-title">
+          <span class="hero-editorial-title-line">Especialistas em</span>
+          <span class="hero-editorial-title-line">
+            <span class="text-rotate" data-words="compra,venda,avaliação,manutenção" aria-live="polite"></span>
+          </span>
+          <span class="hero-editorial-title-line">de veículos.</span>
+        </h1>
+        <p class="hero-editorial-sub">Você sonha. Nós cuidamos do resto — da busca à entrega da chave. Oito anos, +500 carros avaliados, zero dor de cabeça.</p>
+
+        <div class="hero-editorial-trust">
+          <div class="hero-editorial-trust-item">
+            <span class="hero-editorial-trust-stars">★★★★★</span>
+            <span><strong>4.9</strong> no Google</span>
+          </div>
+          <span class="hero-editorial-trust-sep" aria-hidden="true"></span>
+          <div class="hero-editorial-trust-item"><strong>+500</strong> carros avaliados</div>
+          <span class="hero-editorial-trust-sep" aria-hidden="true"></span>
+          <div class="hero-editorial-trust-item"><strong>8 anos</strong> de expertise</div>
+        </div>
+      </div>
+
+      <aside class="hero-editorial-card" aria-label="Comece agora">
+        <div class="hero-editorial-card-head">
+          <span class="hero-editorial-card-eyebrow">Comece agora · grátis</span>
+          <h2>Conte o que você precisa</h2>
+          <p>Um agente retorna em até 2h úteis pelo WhatsApp.</p>
+        </div>
+
+        <form class="hero-editorial-form" data-hero-form>
+          <div class="field">
+            <label for="hero-need">Do que você precisa?</label>
+            <select id="hero-need" name="need" required>
+              <option value="">Selecione uma opção…</option>
+              <option value="comprar">Quero comprar um carro</option>
+              <option value="vender">Quero vender meu carro</option>
+              <option value="avaliar">Quero avaliar um carro</option>
+              <option value="cuidar">Manutenção ou reparo</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="hero-phone">Seu WhatsApp</label>
+            <input id="hero-phone" name="phone" type="tel" required placeholder="(11) 99999-9999">
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Começar agora →</button>
+          <p class="hero-editorial-form-tiny">Sem compromisso · atendimento em todo o estado de SP</p>
+        </form>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ========= INTRO PILARES — transição após o hero ========= -->
+<section class="intro-pilares">
+  <div class="container">
+    <div class="intro-pilares-grid">
+      <div class="intro-pilar" data-reveal>
+        <div class="intro-pilar-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 00-7.8 7.8l1.1 1.1L12 21l7.7-7.7 1.1-1.1a5.5 5.5 0 000-7.6z"/></svg>
+        </div>
+        <div class="intro-pilar-body">
+          <h3>Paixão que vira cuidado</h3>
+          <p>Cada carro é tratado como se fosse nosso. Essa é a diferença entre consultoria e balcão de loja.</p>
+        </div>
+      </div>
+      <div class="intro-pilar" data-reveal>
+        <div class="intro-pilar-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v4H3zM3 10h18v11H3z"/><path d="M7 14h4M7 17h7"/></svg>
+        </div>
+        <div class="intro-pilar-body">
+          <h3>Expertise de 8+ anos</h3>
+          <p>Conhecemos o problema crônico de cada modelo. Você decide com dados, não com achismo.</p>
+        </div>
+      </div>
+      <div class="intro-pilar" data-reveal>
+        <div class="intro-pilar-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 4v6c0 5-4 9-9 10-5-1-9-5-9-10V6l9-4z"/><path d="M9 12l2 2 4-4"/></svg>
+        </div>
+        <div class="intro-pilar-body">
+          <h3>Segurança em cada etapa</h3>
+          <p>Histórico, clonagem, mecânica e documentação — verificados antes de você assinar qualquer coisa.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= WHY US — stats editorial ========= -->
+<section class="why-us" id="por-que">
+  <div class="container">
+    <div class="why-us-grid">
+      <div data-reveal>
+        <span class="eyebrow">Por que nós?</span>
+        <h2>Oito anos cuidando do carro dos nossos clientes.</h2>
+        <p class="why-us-subtitle">Unimos paixão por carros, expertise técnica e inteligência de mercado para entregar o melhor resultado.</p>
+      </div>
+      <div class="why-us-stats" data-reveal>
+        <div class="why-us-stat">
+          <div class="why-us-stat-num">+500</div>
+          <div class="why-us-stat-label">Veículos avaliados</div>
+        </div>
+        <div class="why-us-stat">
+          <div class="why-us-stat-num">+8</div>
+          <div class="why-us-stat-label">Anos de experiência</div>
+        </div>
+        <div class="why-us-stat">
+          <div class="why-us-stat-num">98%</div>
+          <div class="why-us-stat-label">Clientes satisfeitos</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= SERVIÇOS ========= -->
+<section id="servicos">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Nossos Serviços</span>
+      <h2 class="section-title">Consultoria 360° para o seu veículo</h2>
+      <p class="section-subtitle">Quatro frentes de atuação para cuidar do ciclo completo do seu carro — comprar, vender, avaliar e manter.</p>
+    </div>
+
+    <div class="services-grid">
+      <article class="service-card-h" data-reveal>
+        <div class="service-card-h-img">
+          <img src="https://images.unsplash.com/photo-1583267746897-2cf415887172?w=400&auto=format&fit=crop&q=80" alt="" loading="lazy">
+        </div>
+        <div class="service-card-h-body">
+          <h3>Agente <span>Vende</span></h3>
+          <p>Cuidamos de tudo quando você decide vender. Avaliação, anúncios, visitas e negociação — melhor valor, sem estresse.</p>
+          <a href="#contato" class="service-card-h-cta">Quero vender meu carro →</a>
+        </div>
+      </article>
+
+      <article class="service-card-h" data-reveal>
+        <div class="service-card-h-img">
+          <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=400&auto=format&fit=crop&q=80" alt="" loading="lazy">
+        </div>
+        <div class="service-card-h-body">
+          <h3>Agente <span>Avalia</span></h3>
+          <p>Encontrou um carro? Fazemos a avaliação técnica completa: histórico, clonagem, mecânica e documentação.</p>
+          <a href="#contato" class="service-card-h-cta">Quero avaliar um carro →</a>
+        </div>
+      </article>
+
+      <article class="service-card-h" data-reveal>
+        <div class="service-card-h-img">
+          <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=400&auto=format&fit=crop&q=80" alt="" loading="lazy">
+        </div>
+        <div class="service-card-h-body">
+          <h3>Agente <span>Encontra</span></h3>
+          <p>Car Hunter. Você descreve o carro ideal, nós localizamos, avaliamos e negociamos por você.</p>
+          <a href="agente-encontra.html" class="service-card-h-cta">Quero que encontrem o carro →</a>
+        </div>
+      </article>
+
+      <article class="service-card-h" data-reveal>
+        <div class="service-card-h-img">
+          <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=400&auto=format&fit=crop&q=80" alt="" loading="lazy">
+        </div>
+        <div class="service-card-h-body">
+          <h3>Agente <span>Cuida</span></h3>
+          <p>Manutenção, revisão ou pós-acidente? Levamos seu carro, acompanhamos o serviço e entregamos pronto.</p>
+          <a href="#contato" class="service-card-h-cta">Quero cuidar do meu carro →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========= DIFERENCIAIS ========= -->
+<section id="diferenciais" class="diff">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Por que contratar Agente?</span>
+      <h2 class="section-title">Seis motivos para confiar no seu agente automotivo</h2>
+      <p class="section-subtitle">Unimos paixão por carros, expertise técnica e inteligência de mercado para entregar o melhor resultado.</p>
+    </div>
+
+    <div class="diff-grid">
+      <div class="diff-card" data-reveal>
+        <div class="diff-icon">❤</div>
+        <div class="diff-content">
+          <h3>Somos apaixonados</h3>
+          <p>Cada carro avaliado recebe o mesmo cuidado que daríamos ao nosso próprio. Isso faz diferença no resultado final.</p>
+        </div>
+      </div>
+      <div class="diff-card" data-reveal>
+        <div class="diff-icon">📊</div>
+        <div class="diff-content">
+          <h3>Banco de dados robusto</h3>
+          <p>Conhecemos os problemas crônicos de cada modelo. Você sabe antes de comprar o que pode dar dor de cabeça depois.</p>
+        </div>
+      </div>
+      <div class="diff-card" data-reveal>
+        <div class="diff-icon">⚡</div>
+        <div class="diff-content">
+          <h3>Comodidade total</h3>
+          <p>Cuidamos da venda do seu carro atual garantindo o melhor valor — sem você precisar atender curioso ou marcar visita.</p>
+        </div>
+      </div>
+      <div class="diff-card" data-reveal>
+        <div class="diff-icon">🛡</div>
+        <div class="diff-content">
+          <h3>Segurança antifraude</h3>
+          <p>Agentes treinados para identificar veículos clonados, sinistrados e com histórico irregular. Zero surpresa ruim.</p>
+        </div>
+      </div>
+      <div class="diff-card" data-reveal>
+        <div class="diff-icon">🔑</div>
+        <div class="diff-content">
+          <h3>Canais exclusivos</h3>
+          <p>Monitoramos oportunidades em leilões, lojas e canais fechados que o comprador comum não acessa.</p>
+        </div>
+      </div>
+      <div class="diff-card" data-reveal>
+        <div class="diff-icon">🎯</div>
+        <div class="diff-content">
+          <h3>Carro certo para você</h3>
+          <p>Indicamos opções conforme orçamento, perfil de uso e objetivos — não o que queremos empurrar.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= ESTOQUE PREVIEW ========= -->
+<section id="estoque">
+  <div class="container">
+    <div class="inv-head" data-reveal>
+      <div>
+        <span class="eyebrow">Estoque em destaque</span>
+        <h2 class="section-title">Carros disponíveis agora</h2>
+        <p class="section-subtitle">Todos os veículos são inspecionados e aprovados pela nossa equipe antes de serem listados.</p>
+      </div>
+      <a href="#" class="btn btn-ghost">Ver estoque completo →</a>
+    </div>
+
+    <div class="inv-grid">
+      <!-- MERCEDES E250 -->
+      <article class="car-card" data-reveal>
+        <div class="car-image">
+          <img src="assets/images/cars/mercedes-e250-2013.jpg" alt="Mercedes-Benz E250 Avantgarde preto" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1563720223185-11003d516935?w=800&auto=format&fit=crop&q=85';">
+          <span class="car-badge car-badge--verified">🔍 Inspecionado 400+ itens</span>
+        </div>
+        <div class="car-info">
+          <div class="car-brand">Mercedes-Benz</div>
+          <div class="car-name">E250 Avantgarde 2013</div>
+          <div class="car-motor">1.8 Turbo · 204cv · 31,6 kgfm · 0–100 em 7,7s</div>
+          <div class="car-specs">
+            <span>⛽ Gasolina</span><span>🔢 58 mil km</span><span>⚙ Auto 7M</span>
+          </div>
+          <ul class="car-highlights">
+            <li>Teto solar</li>
+            <li>Clima 3 zonas</li>
+            <li>Câmera ré + frontal</li>
+            <li>Faróis xenônio</li>
+          </ul>
+          <div class="car-price">
+            <div>
+              <small>Preço à vista</small>
+              <div class="car-price-value">R$ 108.990</div>
+            </div>
+            <a href="https://wa.me/5511916368972?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20Mercedes-Benz%20E250%20Avantgarde%202013%20anunciado%20no%20site." class="car-cta" target="_blank" rel="noopener">Tenho interesse →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- VW TAOS HIGHLINE -->
+      <article class="car-card" data-reveal>
+        <div class="car-image">
+          <img src="assets/images/cars/vw-taos-highline-2023.jpg" alt="Volkswagen Taos Highline preto" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=800&auto=format&fit=crop&q=85';">
+          <span class="car-badge car-badge--verified">🔍 Inspecionado 400+ itens</span>
+        </div>
+        <div class="car-info">
+          <div class="car-brand">Volkswagen</div>
+          <div class="car-name">Taos Highline 2023</div>
+          <div class="car-motor">1.4 TSI · 150cv · 25,5 kgfm · 0–100 em 9,3s</div>
+          <div class="car-specs">
+            <span>⛽ Flex</span><span>🔢 34 mil km</span><span>⚙ Auto 6M</span>
+          </div>
+          <ul class="car-highlights">
+            <li>Teto panorâmico</li>
+            <li>ACC + ponto cego</li>
+            <li>AEB + frenagem autônoma</li>
+            <li>Chave presencial</li>
+          </ul>
+          <div class="car-price">
+            <div>
+              <small>Preço à vista · IPVA 2026 pago</small>
+              <div class="car-price-value">R$ 146.990</div>
+            </div>
+            <a href="https://wa.me/5511916368972?text=Ol%C3%A1%21%20Tenho%20interesse%20na%20Volkswagen%20Taos%20Highline%202023%20anunciada%20no%20site." class="car-cta" target="_blank" rel="noopener">Tenho interesse →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- TOYOTA SW4 SRX -->
+      <article class="car-card" data-reveal>
+        <div class="car-image">
+          <img src="assets/images/cars/toyota-sw4-srx-2019.jpg" alt="Toyota Hilux SW4 SRX cinza" loading="lazy" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800&auto=format&fit=crop&q=85';">
+          <span class="car-badge car-badge--verified">🔍 Inspecionado 400+ itens</span>
+        </div>
+        <div class="car-info">
+          <div class="car-brand">Toyota</div>
+          <div class="car-name">Hilux SW4 SRX 2019</div>
+          <div class="car-motor">2.8 Turbo Diesel · 177cv · 45,9 kgfm · 4x4</div>
+          <div class="car-specs">
+            <span>⛽ Diesel</span><span>🔢 27 mil km</span><span>⚙ Auto 6M</span>
+          </div>
+          <ul class="car-highlights">
+            <li>4x4 com reduzida</li>
+            <li>Tampa traseira motorizada</li>
+            <li>Faróis LED + DRL</li>
+            <li>Assistente de rampa</li>
+          </ul>
+          <div class="car-price">
+            <div>
+              <small>Preço à vista · IPVA 2026 pago</small>
+              <div class="car-price-value">R$ 249.990</div>
+            </div>
+            <a href="https://wa.me/5511916368972?text=Ol%C3%A1%21%20Tenho%20interesse%20na%20Toyota%20Hilux%20SW4%20SRX%202019%20anunciada%20no%20site." class="car-cta" target="_blank" rel="noopener">Tenho interesse →</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="inv-footer">
+      <p class="inv-footer-note">Todos os veículos em <strong>São Paulo – Capital</strong>. Agendamos visita, test drive e entrega para você.</p>
+      <a href="https://wa.me/5511916368972?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20receber%20novas%20op%C3%A7%C3%B5es%20de%20carros." class="btn btn-secondary btn-lg" target="_blank" rel="noopener">Quero receber novas opções →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========= DEPOIMENTOS ========= -->
+<section id="depoimentos" class="testimonials">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Prova social</span>
+      <h2 class="section-title">Quem confia, recomenda</h2>
+      <p class="section-subtitle">Mais de 500 clientes atendidos e uma nota que fala por si.</p>
+    </div>
+
+    <div class="testi-grid">
+      <div class="testi-card" data-reveal>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"Eu estava perdido procurando SUV usado. Em 2 semanas o Agente achou exatamente o que eu queria, dentro do orçamento e com histórico limpo. Vale cada centavo."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">RM</div>
+          <div class="testi-author-info">
+            <strong>Ricardo Mendes</strong>
+            <small>Cliente Agente Encontra — São Paulo/SP</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card" data-reveal>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"Vendi meu carro por R$ 8 mil a mais do que as lojas ofereciam. Cuidaram de tudo: fotos, anúncio, visitas e documentação. Atendimento nota 10."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">JS</div>
+          <div class="testi-author-info">
+            <strong>Juliana Souza</strong>
+            <small>Cliente Agente Vende — Campinas/SP</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card" data-reveal>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"Quase comprei um carro clonado. Felizmente a equipe do Agente identificou na avaliação técnica. Economizei um prejuízo enorme. Recomendo de olhos fechados."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">CA</div>
+          <div class="testi-author-info">
+            <strong>Carlos Almeida</strong>
+            <small>Cliente Agente Avalia — Santo André/SP</small>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testi-bottom">
+      <div class="google-badge">
+        <div class="google-badge-logo">G</div>
+        <div class="hero-trust-stars">★★★★★</div>
+        <div class="google-badge-rating">
+          <strong>4.9 de 5</strong>
+          <small>Baseado em +120 avaliações no Google</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= BLOG ========= -->
+<section id="blog">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Conteúdo</span>
+      <h2 class="section-title">Aprenda antes de comprar</h2>
+      <p class="section-subtitle">Dicas práticas para tomar decisões automotivas mais inteligentes.</p>
+    </div>
+
+    <div class="blog-grid">
+      <article class="blog-card" data-reveal>
+        <div class="blog-image"><img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?w=600&auto=format&fit=crop&q=80" alt="" loading="lazy"></div>
+        <div class="blog-info">
+          <span class="blog-tag">Guia</span>
+          <h3 class="blog-title">Como identificar um carro clonado antes de comprar</h3>
+          <div class="blog-meta"><span>20 abr 2026</span>·<span>5 min de leitura</span></div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-reveal>
+        <div class="blog-image"><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=600&auto=format&fit=crop&q=80" alt="" loading="lazy"></div>
+        <div class="blog-info">
+          <span class="blog-tag">Avaliação</span>
+          <h3 class="blog-title">Quanto vale meu carro? Entenda como funciona a avaliação</h3>
+          <div class="blog-meta"><span>12 abr 2026</span>·<span>7 min de leitura</span></div>
+        </div>
+      </article>
+
+      <article class="blog-card" data-reveal>
+        <div class="blog-image"><img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=600&auto=format&fit=crop&q=80" alt="" loading="lazy"></div>
+        <div class="blog-info">
+          <span class="blog-tag">Car Hunter</span>
+          <h3 class="blog-title">Car Hunter: o que é e por que pode te fazer economizar muito</h3>
+          <div class="blog-meta"><span>02 abr 2026</span>·<span>6 min de leitura</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========= CONTATO ========= -->
+<section id="contato" class="diff">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">Fale com o agente</span>
+      <h2 class="section-title">Vamos conversar sobre o seu veículo?</h2>
+      <p class="section-subtitle">Em 3 passos rápidos você fala com um consultor. Sem formulário chato, sem robô.</p>
+    </div>
+
+    <div class="contact-grid">
+      <form class="contact-form" data-multistep data-reveal>
+        <div class="multi-step">
+          <div class="step-progress">
+            <div class="step-dot is-done"></div>
+            <div class="step-dot"></div>
+            <div class="step-dot"></div>
+          </div>
+
+          <input type="hidden" name="need">
+
+          <!-- Passo 1 -->
+          <div class="step is-active">
+            <h3>O que você precisa?</h3>
+            <p class="step-subtitle">Escolha uma opção para começarmos.</p>
+            <div class="step-options">
+              <button type="button" class="step-option" data-value="comprar">
+                <div class="step-option-icon">🔑</div>
+                <strong>Comprar um carro</strong>
+                <small>Car Hunter / encontrar</small>
+              </button>
+              <button type="button" class="step-option" data-value="vender">
+                <div class="step-option-icon">💰</div>
+                <strong>Vender meu carro</strong>
+                <small>Pelo melhor valor</small>
+              </button>
+              <button type="button" class="step-option" data-value="avaliar">
+                <div class="step-option-icon">🔍</div>
+                <strong>Avaliar um carro</strong>
+                <small>Antes de comprar</small>
+              </button>
+              <button type="button" class="step-option" data-value="cuidar">
+                <div class="step-option-icon">🛠</div>
+                <strong>Manutenção</strong>
+                <small>Revisão ou reparo</small>
+              </button>
+            </div>
+          </div>
+
+          <!-- Passo 2 -->
+          <div class="step">
+            <h3>Conte um pouco mais</h3>
+            <p class="step-subtitle">Assim já chegamos com uma sugestão na primeira conversa.</p>
+            <div class="field">
+              <label>Descreva sua necessidade</label>
+              <textarea rows="4" placeholder="Ex: procuro SUV compacto automático até R$ 120 mil, preferência Volkswagen ou Jeep"></textarea>
+            </div>
+            <div class="field">
+              <label>Faixa de orçamento (opcional)</label>
+              <select>
+                <option>Até R$ 50 mil</option>
+                <option>R$ 50 mil – R$ 100 mil</option>
+                <option>R$ 100 mil – R$ 150 mil</option>
+                <option>R$ 150 mil – R$ 250 mil</option>
+                <option>Acima de R$ 250 mil</option>
+              </select>
+            </div>
+            <div class="step-actions">
+              <button type="button" class="step-back" data-back>← Voltar</button>
+              <button type="button" class="btn btn-secondary" data-next>Continuar →</button>
+            </div>
+          </div>
+
+          <!-- Passo 3 -->
+          <div class="step">
+            <h3>Seus dados de contato</h3>
+            <p class="step-subtitle">Prometemos: zero spam. Um agente falará com você pelo WhatsApp.</p>
+            <div class="field">
+              <label>Nome completo</label>
+              <input type="text" required placeholder="Seu nome">
+            </div>
+            <div class="field">
+              <label>WhatsApp</label>
+              <input type="tel" required placeholder="(11) 99999-9999">
+            </div>
+            <div class="field">
+              <label>Melhor horário para contato</label>
+              <select>
+                <option>Manhã (8h-12h)</option>
+                <option>Tarde (13h-18h)</option>
+                <option>Noite (18h-21h)</option>
+                <option>A qualquer hora</option>
+              </select>
+            </div>
+            <div class="step-actions">
+              <button type="button" class="step-back" data-back>← Voltar</button>
+              <button type="submit" class="btn btn-primary">Enviar e falar com agente</button>
+            </div>
+          </div>
+        </div>
+      </form>
+
+      <aside class="contact-aside" data-reveal>
+        <div class="contact-info">
+          <h3>Contato direto</h3>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📍</div>
+            <div class="contact-info-text">
+              <strong>Atendimento</strong>
+              <small>Todo estado de São Paulo — consultoria presencial e online</small>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">📞</div>
+            <div class="contact-info-text">
+              <strong>(11) 91636-8972</strong>
+              <small>WhatsApp e telefone — Seg a Sex, 9h às 19h · Sáb 9h às 14h</small>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon">✉</div>
+            <div class="contact-info-text">
+              <strong>contato@agente.autos</strong>
+              <small>Respondemos em até 24h</small>
+            </div>
+          </div>
+        </div>
+        <div class="contact-map">
+          📍 Mapa (Google Maps embed aqui na versão final)
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ========= CTA FINAL ========= -->
+<section class="cta-final">
+  <div class="container">
+    <div class="cta-final-inner">
+      <div data-reveal>
+        <span class="eyebrow">Sempre aqui por você</span>
+        <h2>Sua satisfação é o que importa.</h2>
+        <p>Não hesite em falar conosco — estamos à disposição para ajudar no que você precisar.</p>
+      </div>
+      <div class="cta-final-actions" data-reveal>
+        <a href="agente-encontra.html" class="cta-final-btn cta-final-btn-primary">
+          <span class="cta-final-btn-icon">🔍</span>
+          Quero comprar um carro
+        </a>
+        <a href="https://wa.me/5511916368972?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20vender%20meu%20carro." target="_blank" rel="noopener" class="cta-final-btn">
+          <span class="cta-final-btn-icon">💰</span>
+          Quero vender meu carro
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========= FOOTER ========= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo" style="color:#fff;">
+          <span class="nav-logo-mark">A</span>
+          <span class="nav-logo-text">Agente Autos <small style="color:rgba(255,255,255,.6);">Consultoria automotiva</small></span>
+        </a>
+        <p>Assessoria completa em compra, venda, avaliação e manutenção de veículos. Você sonha, nós cuidamos do resto.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="YouTube">YT</a>
+          <a href="https://wa.me/5511916368972" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+      <div>
+        <h4>Serviços</h4>
+        <ul class="footer-links">
+          <li><a href="#">Agente Vende</a></li>
+          <li><a href="agente-encontra.html">Agente Encontra</a></li>
+          <li><a href="#">Agente Avalia</a></li>
+          <li><a href="#">Agente Cuida</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Empresa</h4>
+        <ul class="footer-links">
+          <li><a href="#por-que">Por que nós</a></li>
+          <li><a href="#estoque">Estoque</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul class="footer-links">
+          <li><a href="#">Política de Privacidade</a></li>
+          <li><a href="#">Termos de Uso</a></li>
+          <li><a href="#">LGPD</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Agente Autos — Todos os direitos reservados</div>
+      <div>CNPJ 00.000.000/0001-00</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ========= WHATSAPP FLOAT ========= -->
+<a href="https://wa.me/5511916368972?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20uma%20consultoria." class="wpp-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <span class="wpp-float-pulse" aria-hidden="true"></span>
+  <span class="wpp-float-icon" aria-hidden="true">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.1.2-.3.2-.5.1-.3-.1-1.2-.4-2.2-1.4-.8-.8-1.4-1.7-1.5-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.5 3.9.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/></svg>
+  </span>
+  <span class="wpp-label">Fale com um agente</span>
+</a>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
